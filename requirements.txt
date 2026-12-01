@@ -1,0 +1,4 @@
+edge-tts==7.2.3
+Pillow==11.1.0
+google-api-python-client==2.166.0
+google-auth==2.37.0
